@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C24ED28B-D6D1-4D0D-AF06-F10BAC35528F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MyStreamRadio</RootNamespace>
+    <AssemblyName>MyStreamRadio</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.Utils"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Core"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Databases"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Databases.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Dialogs"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Utils"><HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data"><Private>False</Private></Reference>
+    <Reference Include="System.Drawing"><Private>False</Private></Reference>
+    <Reference Include="System.Web"><Private>False</Private></Reference>
+    <Reference Include="System.Web.Extensions"><Private>False</Private></Reference>
+    <Reference Include="System.Windows.Forms"><Private>False</Private></Reference>
+    <Reference Include="System.Xml"><Private>False</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AudioAddict\AudioAddictAPI.cs" />
+    <Compile Include="crtDisplay.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Include="crtDisplay.Designer.cs"><DependentUpon>crtDisplay.cs</DependentUpon></Compile>
+    <Compile Include="frmSetup.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="frmSetup.Designer.cs"><DependentUpon>frmSetup.cs</DependentUpon></Compile>
+    <Compile Include="GUIRadio.cs" />
+    <Compile Include="GuiRecordings.cs" />
+    <Compile Include="Parser.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs"><AutoGen>True</AutoGen><DesignTime>True</DesignTime><DependentUpon>Resources.resx</DependentUpon></Compile>
+    <Compile Include="RadioStation.cs" />
+    <Compile Include="Request.cs" />
+    <Compile Include="Station.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="crtDisplay.resx"><SubType>Designer</SubType><DependentUpon>crtDisplay.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="frmSetup.resx"><SubType>Designer</SubType><DependentUpon>frmSetup.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx"><SubType>Designer</SubType><Generator>ResXFileCodeGenerator</Generator><LastGenOutput>Resources.Designer.cs</LastGenOutput></EmbeddedResource>
+    <EmbeddedResource Include="StreamRadio.png" />
+    <EmbeddedResource Include="StreamRadioDisabled.png" />
+    <EmbeddedResource Include="Template.xml" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,969 @@
+{
+  "name": "Streamradio",
+  "id": "98e3e22c-1c11-420a-9716-25fdf5212128",
+  "version": [
+    0,
+    6,
+    5,
+    999
+  ],
+  "author": "Mark Koenig (kroko); 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/Streamradio",
+  "forum_page": "https://forum.team-mediaportal.com/threads/streamradio.55812/",
+  "description": "Streamradio (MyStreamRadio) for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "C:\\OpenCode\\Streamradio\\src\\MyStreamRadio\\bin\\Release\\MyStreamRadio.dll",
+      "dest": "%Plugins%\\Windows\\MyStreamRadio.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{4f1ca194-688e-46d2-a13d-803207b184d7}-bassenc.dll",
+      "dest": "%Base%\\bassenc.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9ecea756-9499-4721-ae54-7498a75ad8e3}-lame.exe",
+      "dest": "%Base%\\lame.exe"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5fd76908-4e9b-4916-bc57-114614d2772b}-1046 RTL Hit-Radio.xml",
+      "dest": "%Config%\\Radio\\1046 RTL Hit-Radio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a8eb709f-f7a4-4047-8084-ce5ab3cdc5b4}-106!8.xml",
+      "dest": "%Config%\\Radio\\106!8.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d55cc16d-5d41-429c-b250-6c9cf6342c2a}-1067 Rockklassiker.xml",
+      "dest": "%Config%\\Radio\\1067 Rockklassiker.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{aa5a92b7-1b14-49da-af1d-5dcad28dcc2e}-1Live.xml",
+      "dest": "%Config%\\Radio\\1Live.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{6fead23e-643c-461b-8752-8a65a94d722d}-Antenne Thueringen.xml",
+      "dest": "%Config%\\Radio\\Antenne Thueringen.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{df2b324f-c42c-4f6f-87a5-1d46d547cee1}-AntenneBayern.xml",
+      "dest": "%Config%\\Radio\\AntenneBayern.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{3065f4cc-4b1e-4aaf-844a-59605ffba926}-bigFM.xml",
+      "dest": "%Config%\\Radio\\bigFM.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{76184cc9-13f9-4c94-b7b6-3b49c7bcc17c}-Bremen4.xml",
+      "dest": "%Config%\\Radio\\Bremen4.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e7c048ac-e688-44f9-8c26-b45bc55d77bc}-delta radio.xml",
+      "dest": "%Config%\\Radio\\delta radio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{2818e208-84cb-4675-a42d-51dcc10ea27b}-EBM Radio.xml",
+      "dest": "%Config%\\Radio\\EBM Radio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f54e6894-cd5b-472e-8658-4f1cf4aa0f4f}-Energy HH.xml",
+      "dest": "%Config%\\Radio\\Energy HH.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{af12973e-a576-4c41-b171-11e1caeea4cf}-errorFMch1.xml",
+      "dest": "%Config%\\Radio\\errorFMch1.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{55925609-6129-4938-8f71-f6f6cfdac8dd}-errorFMch2.xml",
+      "dest": "%Config%\\Radio\\errorFMch2.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{1e904f8f-10b3-4baa-bda7-d00dc121d4c8}-expresradio.xml",
+      "dest": "%Config%\\Radio\\expresradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9d27a072-4537-4dc4-9158-1a27d75b2d88}-FFN.xml",
+      "dest": "%Config%\\Radio\\FFN.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{065f0e3c-2351-44da-8a73-d61831ba15f7}-fip.xml",
+      "dest": "%Config%\\Radio\\fip.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{848b6f50-e444-456d-a330-8acc2ad6b4b8}-FM4.xml",
+      "dest": "%Config%\\Radio\\FM4.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{6fa53646-22b8-4d07-a0ec-320e92619e16}-gong fm.xml",
+      "dest": "%Config%\\Radio\\gong fm.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{64c485da-86cf-4944-90aa-e46ad06ed738}-Hitradio RTL.xml",
+      "dest": "%Config%\\Radio\\Hitradio RTL.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e87c3a74-86c1-4669-8713-d641c2b7d2da}-HR3.xml",
+      "dest": "%Config%\\Radio\\HR3.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d18c2771-8619-48cb-84eb-7b19b89d30a4}-Indie 1031.xml",
+      "dest": "%Config%\\Radio\\Indie 1031.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5c2cefee-bfe7-46a2-a71a-87dc8595bfd8}-KissFM.xml",
+      "dest": "%Config%\\Radio\\KissFM.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d7018bf2-89ba-469c-ba2b-08e35a747b91}-Klassik Radio.xml",
+      "dest": "%Config%\\Radio\\Klassik Radio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c39fd9a2-e4eb-4f9f-a865-fd5285ef7954}-MDR Jump.xml",
+      "dest": "%Config%\\Radio\\MDR Jump.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{bd7a2eb0-7f16-4bfa-9eab-bb4fe2452a55}-N-Joy.xml",
+      "dest": "%Config%\\Radio\\N-Joy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d12857cd-1ec8-4616-b90e-2d36b00bc1bc}-NDR2.xml",
+      "dest": "%Config%\\Radio\\NDR2.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{73c81ba7-c5a7-4125-8d3b-c2aaf86a2de2}-PSR.xml",
+      "dest": "%Config%\\Radio\\PSR.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8e566b1c-760c-438a-8f79-4ec0b6e42669}-radio hagen.xml",
+      "dest": "%Config%\\Radio\\radio hagen.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c666ac15-4e74-422c-b32b-396bfc98247f}-Radio Hamburg.xml",
+      "dest": "%Config%\\Radio\\Radio Hamburg.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{3ce6d49d-5556-4f30-9574-7d3c50b3dcc0}-Radio Koeln.xml",
+      "dest": "%Config%\\Radio\\Radio Koeln.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ea75d108-a496-4da5-af09-2e2d2460c482}-Radio Mi Amigo.xml",
+      "dest": "%Config%\\Radio\\Radio Mi Amigo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a7c3c338-23f0-4900-ae13-4e25d28a60c4}-Radio Nora.xml",
+      "dest": "%Config%\\Radio\\Radio Nora.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{29ce078c-db06-4562-8475-6805f469286b}-Radio Regenbogen.xml",
+      "dest": "%Config%\\Radio\\Radio Regenbogen.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{276dfcc8-792f-4d3b-80e1-af043cec8fb2}-Radio SAW.xml",
+      "dest": "%Config%\\Radio\\Radio SAW.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{3364d9ce-5a68-48dd-89a9-c2ac6025bab6}-Radio Sputnik.xml",
+      "dest": "%Config%\\Radio\\Radio Sputnik.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{1986ec0b-7082-4ef8-8aca-1970419433db}-Radio21.xml",
+      "dest": "%Config%\\Radio\\Radio21.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{55f848dc-91d0-4a69-9c28-5be0eb48c19f}-rautemusikfm.xml",
+      "dest": "%Config%\\Radio\\rautemusikfm.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{333d2f1d-4684-4d0f-8579-e42ff32ee109}-RMNradio.xml",
+      "dest": "%Config%\\Radio\\RMNradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f3d84a72-099e-4136-9658-7a4f29d2afef}-RMNrelax.xml",
+      "dest": "%Config%\\Radio\\RMNrelax.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7d033528-f561-47fb-b9eb-408fa168dfcc}-rockantenne.xml",
+      "dest": "%Config%\\Radio\\rockantenne.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{385affc6-e876-44bb-bf68-8a6d424ca67d}-RPR1.xml",
+      "dest": "%Config%\\Radio\\RPR1.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{79026fa4-63d9-4e7c-a9e7-310fadb5c6a6}-RSH.xml",
+      "dest": "%Config%\\Radio\\RSH.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{be4be34a-7174-44ef-a0a4-0f4128907497}-SkyTop.xml",
+      "dest": "%Config%\\Radio\\SkyTop.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ed3391bf-5102-4ad7-b2a2-afbd8ba1fa56}-StarFM Nürnberg.xml",
+      "dest": "%Config%\\Radio\\StarFM Nürnberg.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f67c90df-a5f8-4ba5-846e-d2752ed5d54e}-SunshineLive.xml",
+      "dest": "%Config%\\Radio\\SunshineLive.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{56f3fbcc-ee1c-40ce-ba81-87741ec6aacf}-SWR3.xml",
+      "dest": "%Config%\\Radio\\SWR3.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9b73b7be-39c6-4b3f-9f2d-7844bc34c8ab}-Techno4ever.xml",
+      "dest": "%Config%\\Radio\\Techno4ever.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7fda6253-8913-415b-afd2-fafca32c6f78}-The Revolution.xml",
+      "dest": "%Config%\\Radio\\The Revolution.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{64e506f4-92f6-49a1-9c3b-81eca0f20ad5}-SKY.fm - Alternative Rock.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Alternative Rock.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{59a820b5-0908-4183-9fd7-748ad6aa1e2b}-SKY.fm - Ambient.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Ambient.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{27d708d7-f69d-4aae-95ce-16710a38bfa2}-SKY.fm - Bossa Nova.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Bossa Nova.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d2a4ded6-c4a6-4c1e-8d9e-9ca0b4cba538}-SKY.fm - Breaks .xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Breaks .xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{095baf17-7c4f-4ce7-a839-afbc0829511d}-SKY.fm - Chillout.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Chillout.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ed3b859c-7f5f-4672-b863-ba25a6237cf4}-SKY.fm - Christian.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Christian.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7c2f2e47-3e07-4b19-aaa5-421fa8f704b4}-SKY.fm - Christmas.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Christmas.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f6f76296-2b37-44e1-bb8d-3527965ac40d}-SKY.fm - Classic Rap.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Classic Rap.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c331a0d4-73d9-42e7-a525-4d6b6e48e049}-SKY.fm - Classic Rock.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Classic Rock.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{2909a201-da11-4d1c-871a-dfa6f0451c53}-SKY.fm - Classical Guitar.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Classical Guitar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{aa3b62c6-e2ce-4c7e-a47f-b92de9221038}-SKY.fm - Country.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Country.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{56c7587a-f180-4d1a-a001-8dd19b17c2d3}-SKY.fm - DaTempo Lounge.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - DaTempo Lounge.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d50be75b-94ef-4a9d-8d78-28f67d5495ea}-SKY.fm - DJ Mixes.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - DJ Mixes.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5eed7a04-214f-46bc-9b99-2270af894b0a}-SKY.fm - Drum and Bass .xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Drum and Bass .xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{82bf5bc8-35b2-44a0-b11b-8f6c2e47a2d5}-SKY.fm - Electro House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Electro House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{abb16e06-3485-4bed-9a74-d9a14c45b97e}-SKY.fm - Elektro House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Elektro House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{053b120a-e023-4f23-80a8-aaf7712fbf74}-SKY.fm - Euro Dance.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Euro Dance.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c823bca5-ea23-4eba-a328-8bf81ec71338}-SKY.fm - Funky House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Funky House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f97c9540-ca7f-4fb5-a690-557f7d12d48e}-SKY.fm - Future Synthpop.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Future Synthpop.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{654d4afe-1fb9-4176-a9cb-4313827847fe}-SKY.fm - Gapper.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Gapper.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{cec53a1a-76c2-4d46-8e2e-f9d71c87f2e5}-SKY.fm - Goa-Psy Trance.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Goa-Psy Trance.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fb8fe1f2-b07a-40e7-aa7b-a06a90ef7b97}-SKY.fm - Hard Core.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Hard Core.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a11628c9-c57c-4afe-af90-610564acd1df}-SKY.fm - Hard Dance.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Hard Dance.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{dcb49037-0e61-42bd-9023-740b5d02544b}-SKY.fm - Hardstyle.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Hardstyle.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{24fbb4f1-1cb6-4dbf-b517-2644c44b9a47}-SKY.fm - House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{bca142d8-b28b-405a-be5f-209bb0b76740}-SKY.fm - Indie Rock.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Indie Rock.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8391f585-f81a-4346-b445-b03820656f6b}-SKY.fm - Lounge.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Lounge.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{cb2bdb6f-fe52-4b96-88a0-09fda3622cf4}-SKY.fm - Love Music.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Love Music.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e380804e-8de2-43e7-b313-f156a32e8e5c}-SKY.fm - Minimal.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Minimal.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d254d843-85d5-48a2-acb1-c2ca1e603dc3}-SKY.fm - Modern Jazz.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Modern Jazz.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c372bc62-85a9-4d91-8f66-5ce06e651b79}-SKY.fm - Mostly Classical.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Mostly Classical.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{da8cfc11-8049-4e19-8d53-0ab0f39b6a6a}-SKY.fm - New Age.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - New Age.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{6646925b-4795-47e2-bf75-aed845d72dfe}-SKY.fm - Oldies.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Oldies.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a07d3e3a-ddeb-43d7-b12b-78355c8e352c}-SKY.fm - Oldschool Electronica .xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Oldschool Electronica .xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{93710474-9a54-47c0-9161-86fad08acbf7}-SKY.fm - Oldschool Electronica.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Oldschool Electronica.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e653ffc5-bc58-410c-9563-85fc9b2274d7}-SKY.fm - Piano Jazz.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Piano Jazz.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7cc160ea-2325-4028-bfad-d2948dc47438}-SKY.fm - Progressive.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Progressive.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{4477f650-b0d2-4aa3-a9f8-30841bbf7099}-SKY.fm - Roots Reggae.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Roots Reggae.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{882677e6-400d-41ab-8274-1e71802350a0}-SKY.fm - Salsa.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Salsa.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8994e323-45ba-4d57-8c92-9ab88da13ae9}-SKY.fm - Smooth Jazz.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Smooth Jazz.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f8fe6414-a6a4-4ef7-b8fb-30ad5d8d6818}-SKY.fm - Solo Piano.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Solo Piano.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{12c10c45-a173-47a7-bf23-ee15630eb622}-SKY.fm - Soulful House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Soulful House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9bd08963-31f7-4361-8364-7f0757c251a7}-SKY.fm - Soundtracks.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Soundtracks.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{0b735f86-6832-4619-84be-85eb21277bfe}-SKY.fm - Techno.XML",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Techno.XML"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{320c9b00-5b31-4f53-97bb-9b5aea7e12f7}-SKY.fm - The 70s.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - The 70s.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d2def1e2-c73b-40c9-b871-f02261e793d4}-SKY.fm - The 80s.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - The 80s.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ed7da6da-a816-4cd9-98f2-fe5466c3f0ea}-SKY.fm - Trance.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Trance.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{92b65eaa-84ec-4c8e-9d4c-26740034b15b}-SKY.fm - Tribal House.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Tribal House.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d8002bfc-bdda-4a3f-93fb-33d1f89a806a}-SKY.fm - Uptempo Smooth Jazz.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Uptempo Smooth Jazz.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{43c6eac1-9f32-4ea2-a7d5-4ce99799bfd3}-SKY.fm - Urban Jamz.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Urban Jamz.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{45b5b90a-a82a-44b4-9af4-c1b7e668c0fe}-SKY.fm - Vocal Trance.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - Vocal Trance.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a5600d73-89eb-4400-b57a-be66f7261f92}-SKY.fm - World Music.xml",
+      "dest": "%Config%\\Radio\\SkyFM\\SKY.fm - World Music.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8a60940c-7f18-4af7-8fe3-8eb3bf189b7e}-1046 RTL Hit-Radio.png",
+      "dest": "%Config%\\Thumbs\\Radio\\1046 RTL Hit-Radio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{97f75564-6e9c-4078-ba1b-031469dd8c58}-106!8.png",
+      "dest": "%Config%\\Thumbs\\Radio\\106!8.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d6012153-0033-4a6c-8a74-e94c7b539108}-1067 Rockklassiker.png",
+      "dest": "%Config%\\Thumbs\\Radio\\1067 Rockklassiker.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{6cb4d400-09fc-4ff5-b649-64b2d63b186c}-1Live.png",
+      "dest": "%Config%\\Thumbs\\Radio\\1Live.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a8cb7f39-e5a5-499b-a734-ee8a3c06d290}-95Crave.png",
+      "dest": "%Config%\\Thumbs\\Radio\\95Crave.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ef1f2cf0-774f-4339-adb0-eeec6f6c45e3}-Antenne Thueringen.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Antenne Thueringen.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{39cb36fe-f3a6-413b-aeb3-c2c0c7fd0595}-AntenneBayern.jpg",
+      "dest": "%Config%\\Thumbs\\Radio\\AntenneBayern.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{2bbe311b-067b-4df3-8104-7edb61d19d11}-au.png",
+      "dest": "%Config%\\Thumbs\\Radio\\au.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{59d32cfd-09a0-477e-b5bc-4c26c4a6b15f}-bigFM.png",
+      "dest": "%Config%\\Thumbs\\Radio\\bigFM.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{cc061120-7915-4d31-a47d-4cd24d38a856}-Bremen4.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Bremen4.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{cf024ac7-3333-4a5f-8f3e-b25abc64f5f7}-ca.png",
+      "dest": "%Config%\\Thumbs\\Radio\\ca.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{75dbf668-43ef-43fe-9017-147032dc40f9}-chillout.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\chillout.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{129af204-e4f8-4eaf-b5fb-a7985d4c74cd}-de.png",
+      "dest": "%Config%\\Thumbs\\Radio\\de.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{95f50aee-3a70-4fb3-ba77-96df0aea5aec}-delta radio.png",
+      "dest": "%Config%\\Thumbs\\Radio\\delta radio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ce2e4022-5fad-4922-8b25-63baeffcdb7a}-EBM Radio.png",
+      "dest": "%Config%\\Thumbs\\Radio\\EBM Radio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{71f83dbc-e360-476e-956a-44f5e93cbe00}-Energy HH.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Energy HH.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7430e9c4-f5aa-45db-a121-298e9ddce4d7}-errorFMch1.png",
+      "dest": "%Config%\\Thumbs\\Radio\\errorFMch1.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{3094a2af-2a36-4ac6-a0cb-765a271e448a}-errorFMch2.png",
+      "dest": "%Config%\\Thumbs\\Radio\\errorFMch2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f568ad33-548c-4cb7-8e83-31a9a956da5d}-es.png",
+      "dest": "%Config%\\Thumbs\\Radio\\es.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9fa4cfb3-f11b-4778-aab0-1ea30c802d9f}-expresradio.png",
+      "dest": "%Config%\\Thumbs\\Radio\\expresradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{91c193c2-1267-49b5-be9c-95d3c7f64ef4}-FFN.png",
+      "dest": "%Config%\\Thumbs\\Radio\\FFN.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{760b80c2-de9b-46b7-970d-1b6f8b819fb5}-fip.png",
+      "dest": "%Config%\\Thumbs\\Radio\\fip.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f0495b03-99da-40c3-9fea-f5923d3ce44a}-FM4.png",
+      "dest": "%Config%\\Thumbs\\Radio\\FM4.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c548357b-bebe-475e-b444-5386e984cc43}-fr.png",
+      "dest": "%Config%\\Thumbs\\Radio\\fr.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{1dd1b005-856a-4c81-964a-a6fbaa219555}-gong fm.png",
+      "dest": "%Config%\\Thumbs\\Radio\\gong fm.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{6308ae43-0dc4-4299-9320-1969a86635a7}-Hitradio RTL.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Hitradio RTL.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e9be9eb7-d2a8-453b-89d6-b0f12ba4b687}-HR3.png",
+      "dest": "%Config%\\Thumbs\\Radio\\HR3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9c018898-4d9f-4e8c-ab5a-5d569a8297c2}-indie103.png",
+      "dest": "%Config%\\Thumbs\\Radio\\indie103.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9d2c7015-c383-4d13-899f-409494e18941}-it.png",
+      "dest": "%Config%\\Thumbs\\Radio\\it.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8f45f6a2-0f18-4642-8209-3ce51639c3ca}-KissFM.png",
+      "dest": "%Config%\\Thumbs\\Radio\\KissFM.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{38529dfc-144b-4f68-943d-424acfcb6988}-klassikradioLogo.png",
+      "dest": "%Config%\\Thumbs\\Radio\\klassikradioLogo.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ce7b1b84-b414-4bb8-aacc-9d1b6e77e6d3}-komponenten_zubehoer_pgrp_banner.png",
+      "dest": "%Config%\\Thumbs\\Radio\\komponenten_zubehoer_pgrp_banner.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{523fe92c-4940-432e-bad4-cf83506b4a36}-MDR Jump.png",
+      "dest": "%Config%\\Thumbs\\Radio\\MDR Jump.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{92bd5e7c-e1e3-4718-9e1d-c888b4c6e3f6}-N-Joy.png",
+      "dest": "%Config%\\Thumbs\\Radio\\N-Joy.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e465c83b-e33a-4c23-af8f-5b7b082c3b32}-NDR2.png",
+      "dest": "%Config%\\Thumbs\\Radio\\NDR2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{b10f7b15-46c5-4c07-b420-0520f0db0044}-PSR.png",
+      "dest": "%Config%\\Thumbs\\Radio\\PSR.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fed1a605-61d7-49c2-8b3f-50b9e3a4bf04}-radio hagen.png",
+      "dest": "%Config%\\Thumbs\\Radio\\radio hagen.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{52f1c037-aae9-405d-9e52-2070f51d88fa}-Radio Hamburg.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Hamburg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e61f2a76-2e89-4228-a87e-b53c8cfa2dec}-Radio Koeln.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Koeln.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{4342c619-5971-4a3d-9544-fefc461599ad}-Radio Mi Amigo.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Mi Amigo.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{1c833b96-0aec-48a6-a28c-4afcbc5e911e}-Radio Nora.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Nora.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c14483d9-46d2-4d00-b42f-513817a61f4c}-Radio Regenbogen.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Regenbogen.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{56fe0aa8-92c2-4809-aaa4-184efc085497}-Radio SAW.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio SAW.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5a1fc018-d497-460a-8214-a274f33e3ec4}-Radio Sputnik.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio Sputnik.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{0d3ba0ca-1b17-4034-904d-b582ea1c2159}-Radio21.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Radio21.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5315bf2f-c934-437f-849e-0bf345602843}-rautemusikfm.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\rautemusikfm.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e0dcf26a-aabc-45f1-81fe-f43e29909a7d}-rec.png",
+      "dest": "%Config%\\Thumbs\\Radio\\rec.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fb063b38-c133-46b5-ae28-abf9d4e663ff}-RMNradio.png",
+      "dest": "%Config%\\Thumbs\\Radio\\RMNradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{0b912a1f-3164-4519-a5b0-17c164a5b6f2}-RMNrelax.png",
+      "dest": "%Config%\\Thumbs\\Radio\\RMNrelax.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{0c424cf6-a6b8-47aa-8c07-52235f1ab8d7}-RockAntenne.jpg",
+      "dest": "%Config%\\Thumbs\\Radio\\RockAntenne.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{16c6865b-d699-4021-ae8a-dd438be30c2e}-RPR1.png",
+      "dest": "%Config%\\Thumbs\\Radio\\RPR1.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9bfae905-25b9-493f-b24a-3899cf9a2b76}-RSH.png",
+      "dest": "%Config%\\Thumbs\\Radio\\RSH.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{b01f57a8-c1f1-42c9-a46d-0ad3f890a86a}-SKY.fm - Alternative Rock.bmp",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Alternative Rock.bmp"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e06460cd-eea1-4114-9f01-b6b23cb3b86d}-SKY.fm - Ambient.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Ambient.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{2b81ef65-fe0f-420c-89ed-960a59bd46d3}-SKY.fm - Bossa Nova.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Bossa Nova.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{09857474-cb5d-4b9f-b1bf-6ee034785bab}-SKY.fm - Breaks.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Breaks.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{02b4e29f-bb59-4f9f-9b64-bb2a9b875b3f}-SKY.fm - Chillout.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Chillout.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{05120621-f788-40e1-a59e-dce64568cefa}-SKY.fm - Christian.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Christian.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{96652348-d07b-4b86-913e-8584e399db99}-SKY.fm - Christmas.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Christmas.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9a7a2349-bf5e-41e2-9576-0639e27e6403}-SKY.fm - Classic Rock.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Classic Rock.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{37a57af0-ff02-408b-8913-c7894fb7033c}-SKY.fm - Classical Guitar.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Classical Guitar.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{41aa08ba-9b16-4b2f-bb03-5a6320544c69}-SKY.fm - Country.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Country.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{98b5fde4-0136-42c6-8ad7-2cfae96ec4bd}-SKY.fm - DJ Mixes.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - DJ Mixes.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{87d53618-8020-4eb0-9b94-ba7d4c4566fd}-SKY.fm - Drum and Bass.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Drum and Bass.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d76eec89-319e-4dc3-b48c-d225ff7d7b7b}-SKY.fm - Electro House.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Electro House.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{cd5eff6c-b5af-4863-a37f-07b8c985db08}-SKY.fm - Euro Dance.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Euro Dance.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d60eba96-03b0-449b-a8de-ddae71c75008}-SKY.fm - Funky House.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Funky House.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{ecd39ef8-e53c-48b6-a599-509fa280af93}-SKY.fm - Future Synthpop.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Future Synthpop.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{2c2e3daf-fcc8-4c3c-853a-085675a0731e}-SKY.fm - Gabber.GIF",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Gabber.GIF"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{679e83e7-fa31-4f0c-8c2b-bac229b1c0f8}-SKY.fm - GoaPsy Trance.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - GoaPsy Trance.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fe639835-3880-4425-8632-5869de726cf0}-SKY.fm - Hard Core.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Hard Core.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{408c94cf-a33c-45f8-bf01-c532e2e9ebed}-SKY.fm - Hard Dance.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Hard Dance.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8eb77b5b-b33e-41ab-9212-0467fd2e0737}-SKY.fm - Hardstyle.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Hardstyle.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{dd49f2d2-d900-4ff6-94cb-a0e662f0049b}-SKY.fm - House.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - House.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{de8367ed-9dd8-438f-a800-ff360979d653}-SKY.fm - Indie Rock.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Indie Rock.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d860383d-9f6b-4694-9c4b-f302b1885c1e}-SKY.fm - Lounge.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Lounge.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e6a05baf-50bd-4830-b427-13c85fb66398}-SKY.fm - Love Music.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Love Music.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{31a83fb0-4be7-403f-ac84-dd1ee156dc0b}-SKY.fm - Minimal.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Minimal.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d6ad2d03-c42a-4dfb-9c9b-6c3ea6e4c4a0}-SKY.fm - Modern Jazz.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Modern Jazz.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{5d4a0489-c40a-4762-b9cd-b25f77d1f058}-SKY.fm - Mostly Classical.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Mostly Classical.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{076720ad-2ade-4fa8-b5b2-917cfac17a1f}-SKY.fm - New Age.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - New Age.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fc33e175-cfdd-4eb8-a35d-158a92add7de}-SKY.fm - Oldies.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Oldies.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{abe8cc10-8ab2-4fe7-b8bb-eaea8db64584}-SKY.fm - Oldschool Electonica.GIF",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Oldschool Electonica.GIF"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7a2a1e9f-db09-43d0-aef1-5de08a26ec49}-SKY.fm - Piano Jazz.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Piano Jazz.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f5aa0f8d-ee6d-445f-9e41-9253ecd59a66}-SKY.fm - Progressive.GIF",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Progressive.GIF"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{925b27a0-f1ad-45f4-80b8-71b036665059}-SKY.fm - Rap.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Rap.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{64991efc-1955-4769-8def-ef83e748b394}-SKY.fm - Roots Reggae.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Roots Reggae.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{273a9d4a-ec91-40b7-ae43-48901037cbd8}-SKY.fm - Salsa.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Salsa.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{1b6839f3-ce66-400a-98c0-341a7f9c9b72}-SKY.fm - Smooth Jazz.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Smooth Jazz.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a14d1142-1194-496d-ae43-0e9e30a47be7}-SKY.fm - Solo Piano.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Solo Piano.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a6fb9897-9705-408c-a3a7-456eea9fcd14}-SKY.fm - Soulful House.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Soulful House.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{b61254c0-3c08-4b99-ba18-5d60dd71bc02}-SKY.fm - Soundtracks.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Soundtracks.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{bd1572fe-4857-48a0-9e49-d5daf679db59}-SKY.fm - Techno.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Techno.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{fae1c1e4-263b-4331-9225-51cf66097fff}-SKY.fm - The 70s.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - The 70s.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f42ad713-b40f-4e59-a66a-b60c216115e4}-SKY.fm - The 80s.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - The 80s.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{8af7e160-d451-4be6-8d97-e92781c84729}-SKY.fm - Trance.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Trance.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a7f2f139-f920-4938-8ec9-69107eb5d8cb}-SKY.fm - Tribal House.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Tribal House.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{900bd657-a313-40dc-beba-aa34aa3dab30}-SKY.fm - Uptempo Smooth Jazz.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Uptempo Smooth Jazz.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a25ff65b-57c9-47ad-9d85-cf61d1cc7abb}-SKY.fm - Urban Jamz.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Urban Jamz.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{46b3ed54-4b21-42d5-9cd1-8b637640711d}-SKY.fm - Vocal Trance.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - Vocal Trance.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{4f2989d6-9cec-4781-88ec-26e3430ced57}-SKY.fm - World Music.JPG",
+      "dest": "%Config%\\Thumbs\\Radio\\SKY.fm - World Music.JPG"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d6c31d8e-1717-4c5e-9971-7a9ea38a5f2b}-StarFM Nürnberg.png",
+      "dest": "%Config%\\Thumbs\\Radio\\StarFM Nürnberg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9bac0e9d-36c0-47aa-9cbf-7a34be6177a8}-SunshineLive.png",
+      "dest": "%Config%\\Thumbs\\Radio\\SunshineLive.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{c5c74b24-d3af-4459-9861-6d792a5f0a90}-swr3.png",
+      "dest": "%Config%\\Thumbs\\Radio\\swr3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{04556788-b4dc-4270-808f-6abe9cd270a1}-Techno4ever.png",
+      "dest": "%Config%\\Thumbs\\Radio\\Techno4ever.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{f9b68adf-0144-40e2-b60d-4d642e811510}-The Revolution.png",
+      "dest": "%Config%\\Thumbs\\Radio\\The Revolution.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{72891db1-23d5-4778-bd88-cb5584472581}-top40.png",
+      "dest": "%Config%\\Thumbs\\Radio\\top40.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{41d298bf-20bc-4147-99e4-cb6154afa977}-tophits.gif",
+      "dest": "%Config%\\Thumbs\\Radio\\tophits.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{d88f6d0f-a4d8-4345-98df-199aef1f4454}-uk.png",
+      "dest": "%Config%\\Thumbs\\Radio\\uk.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{327e2c5a-16e2-4d6a-92f5-7d6e065315da}-us.png",
+      "dest": "%Config%\\Thumbs\\Radio\\us.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a6aaf03f-5e8f-43e8-89b4-bc31812b47fa}-xfm.png",
+      "dest": "%Config%\\Thumbs\\Radio\\xfm.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e15d6483-cf71-4a1a-8c2d-a1ca9dfcb162}-mystreamradio.xml",
+      "dest": "%Skin%\\Blue3\\mystreamradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{34ba0a85-5570-41fd-b6c4-0ce1e32b3a63}-hover_my streamradio.png",
+      "dest": "%Skin%\\Blue3\\Media\\hover_my streamradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{e04ed119-9a7a-4186-92a1-0651eb48e27d}-icecast.png",
+      "dest": "%Skin%\\Blue3\\Media\\icecast.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{597c2ba7-3296-45b8-a1f4-c9132c83ba81}-icecastBig.png",
+      "dest": "%Skin%\\Blue3\\Media\\icecastBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a4f5af71-efc0-4f9a-9c02-61a0a46283a8}-shout.png",
+      "dest": "%Skin%\\Blue3\\Media\\shout.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{0386f708-573f-417b-bcaf-cabc00e04452}-shoutBig.png",
+      "dest": "%Skin%\\Blue3\\Media\\shoutBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{595d0657-015a-447d-9b06-21011fb7dac9}-webstream_logo.png",
+      "dest": "%Skin%\\Blue3\\Media\\webstream_logo.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{9904db52-e585-4dfa-9bb4-5e288bb8d8b3}-mystreamradio_recs.xml",
+      "dest": "%Skin%\\Blue3\\mystreamradio_recs.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{3e29a9dc-a307-42e2-9c32-9ba90e8fd5e3}-mystreamradio.xml",
+      "dest": "%Skin%\\Blue3Wide\\mystreamradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\skin_titan\\mystreamradio.xml",
+      "dest": "%Skin%\\Titan\\mystreamradio.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{749ae80a-2559-4acc-8653-4e3bf3ed6211}-hover_my streamradio.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\hover_my streamradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{749ae80a-2559-4acc-8653-4e3bf3ed6211}-hover_my streamradio.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_my streamradio.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{711eaf48-aab1-4799-8a88-4f244262b982}-icecast.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\icecast.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{711eaf48-aab1-4799-8a88-4f244262b982}-icecast.png",
+      "dest": "%Skin%\\Titan\\Media\\icecast.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{bb8595f7-66b8-4401-9257-ecd1696aebba}-icecastBig.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\icecastBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{bb8595f7-66b8-4401-9257-ecd1696aebba}-icecastBig.png",
+      "dest": "%Skin%\\Titan\\Media\\icecastBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7d4ae2f6-ac3d-47ae-8c9c-98395518d185}-shout.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\shout.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{7d4ae2f6-ac3d-47ae-8c9c-98395518d185}-shout.png",
+      "dest": "%Skin%\\Titan\\Media\\shout.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{41a1e110-747b-4a5f-8ca7-a2eef6dca23d}-shoutBig.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\shoutBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{41a1e110-747b-4a5f-8ca7-a2eef6dca23d}-shoutBig.png",
+      "dest": "%Skin%\\Titan\\Media\\shoutBig.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{140caa72-182c-4864-81c8-a1fca87b6554}-webstream_logo.png",
+      "dest": "%Skin%\\Blue3Wide\\Media\\webstream_logo.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{140caa72-182c-4864-81c8-a1fca87b6554}-webstream_logo.png",
+      "dest": "%Skin%\\Titan\\Media\\webstream_logo.png"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\orig_pkg2\\Installer{CopyFile}\\{a26cacc5-36a4-4542-a1c0-d3988d8a2a50}-mystreamradio_recs.xml",
+      "dest": "%Skin%\\Blue3Wide\\mystreamradio_recs.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\Streamradio\\skin_titan\\mystreamradio_recs.xml",
+      "dest": "%Skin%\\Titan\\mystreamradio_recs.xml"
+    }
+  ]
+}

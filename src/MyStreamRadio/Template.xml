@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <station>
+  <name></name>
+  <short></short>
+  <description></description>
+  <homepage></homepage>
+  <position></position>
+  <logo></logo>
+  <bouquet></bouquet>
+  <category></category>
+  <language></language>
+  <country></country>
+  <quality></quality>
+ </station>
+
+ <stream>
+  <url></url>
+ </stream>
+
+ <parser>
+  <method>0</method>
+  <get></get>
+  <search></search>
+  <offset></offset>
+  <start></start>
+  <start2></start2>
+  <stop></stop>
+  <devider></devider>
+  <image></image>
+  <imageUrl></imageUrl>
+  <swap>no</swap>
+ </parser>
+
+</profile>
+
