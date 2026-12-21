@@ -1,0 +1,8 @@
+orig_pkg/
+orig_pkg2/
+skin_titan/
+bin/
+obj/
+dist/
+*.pdb
+*.user
