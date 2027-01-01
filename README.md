@@ -1,5 +1,13 @@
 # Streamradio 0.6.5.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyStreamradioV2/
+- Original author(s): Mark Koenig (kroko)
+- Licence: Original upstream source and plugin licensing apply (see the original source headers).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of MyStreamRadio (Streamradio) from SourceForge `mp-plugins` `MyStreamradioV2` to MediaPortal 1.39 / .NET Framework 4.7.2.
 
 ## Status
